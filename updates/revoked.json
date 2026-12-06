@@ -1,0 +1,15 @@
+{
+  "payload": {
+    "v": 1,
+    "kind": "revocation_list",
+    "issued_at": 1796599687,
+    "count": 1,
+    "revoked": [
+      {
+        "license_id": "LM-cdc7eac3819a",
+        "revoked_at": 1796599687
+      }
+    ]
+  },
+  "sig": "z/JBkJ63C5blB4bX27oIpRfQFRzDdPq4ZC+mHG2lQacVHtqH5MqbWgyXdAXWVngzGpXGi5QeTywsNz7O+MdODQ=="
+}
