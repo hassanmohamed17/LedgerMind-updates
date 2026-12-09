@@ -2,7 +2,7 @@
   "payload": {
     "v": 1,
     "kind": "revocation_list",
-    "issued_at": 1796833713,
+    "issued_at": 1796833718,
     "count": 2,
     "revoked": [
       {
@@ -15,5 +15,5 @@
       }
     ]
   },
-  "sig": "wZ110cM2TCAj8ej05HMMsnl5LDxUAeAZxq+d91lELlMx8JPp4+I0tmfpu9i+PJP57okg1kcPvxE393OvaKkrCQ=="
+  "sig": "hW5n3VthKQ1XKnbVGqewI9fFks+GxzLvCGgs7J92E007B0p3lDK+XNK1lfM3H++EsLkC/8K/W7ddBWeCaBRpDg=="
 }
