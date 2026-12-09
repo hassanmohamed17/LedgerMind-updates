@@ -2,18 +2,14 @@
   "payload": {
     "v": 1,
     "kind": "revocation_list",
-    "issued_at": 1796779666,
-    "count": 2,
+    "issued_at": 1796779699,
+    "count": 1,
     "revoked": [
       {
         "license_id": "LM-723e6a5ab43a",
         "revoked_at": 1796600532
-      },
-      {
-        "license_id": "LM-cdc7eac3819a",
-        "revoked_at": 1796776233
       }
     ]
   },
-  "sig": "ABhIxIXnK2rmYe//k3AdFuNW3XPkzv5O3VQLaChN81Ug34y5qBD25c9yJgFTa0WCXhoyQAINbmRrVirYMemnBw=="
+  "sig": "TbZZ/Q5FnmnZiBp2LVDPQsTKfsHAEBxtTrEPL3GonCOzGIAtpV+6OH6IYWTUkBKAFSPKo6C5beXAb3GkOTznBg=="
 }
